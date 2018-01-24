@@ -21,3 +21,13 @@ Some of you may think, why is Latency more important than Bandwidth? If you don'
 As said before networked games uses a lot of tricks to work, if you are too young you might not known that before we all had internet speed ranging around 56kbps (Around 7 kilobyte per second), while today it's common to have internet speed surpassing 1 megabyte per second (Around 142 times more information per second).
 
 Games then had to deal with sending extremely small packets of data, not much information could be exchanged. Although you might see later that 7kilobytes is a lot of info, this was in excellent conditions, and you couldn't just hug all the resources for yourself.  
+
+## The Tricks
+In a nutshell: __Sending the minimum amount of data necessary to interpret the current game state.__
+
+There are a variety of ways of doing this, from most simply not sending data that the client don't need to known about (Like not sending data of objects the client can't see nor interact, If it's irrelevant to known, why known it?), to making predictions about stuff (If someone has been walking forward last update, it is more likely he will keep walking forward until we are certain he has stopped or changed directions).  
+This can get complicated really fast, but you can take your time learning it.
+
+Some common tricks may be found at this article: https://en.wikipedia.org/wiki/Lag#Solutions_and_lag_compensation
+
+## 
