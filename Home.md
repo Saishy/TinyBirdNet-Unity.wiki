@@ -4,7 +4,7 @@ Welcome to the TinyBirdNet-Unity wiki!
 - [[Home|Home]]
    - [What is TinyBirdNet?](#what-is-tinybirdnet)
    - [Why use TinyBirdNet?](#why-use-tinybirdnet)
-- [[Multiplayer Rookie]|Multiplayer Rookie]
+- [[Multiplayer Rookie|Multiplayer Rookie]]
 
 ## What is TinyBirdNet?
 
