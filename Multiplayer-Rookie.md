@@ -1,6 +1,12 @@
 This page is directed to people who have never done networking multiplayer or those who are very new to it.  
 Basic concepts will be explained, if you feel you already have a good grasp of it, please proceed to the next tutorials.
 
+### Table of Contests
+- [Types of Networked Games](#types-of-networked-games)
+- [How do Network?](#how-do-network)
+- [The Tricks](#the-tricks)
+- [The Data](#the-data)
+
 ## Types of Networked Games
 TinyBirdNet uses a **Client/Server** archetype, this mean that each client is connected to a single server. So if a client wants to send information to another client it will first need to send it to the server, who will redirect the information.
 
