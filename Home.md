@@ -2,6 +2,8 @@ Welcome to the TinyBirdNet-Unity wiki!
 
 ### Table of Contests
 - [[Home|Home]]
+   - [[What is TinyBirdNet?|#what-is-tinybirdnet]]
+   - [[Why use TinyBirdNet?|#why-use-tinybirdnet]]
 
 ## What is TinyBirdNet?
 
