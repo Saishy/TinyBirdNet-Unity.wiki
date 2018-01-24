@@ -25,9 +25,16 @@ Games then had to deal with sending extremely small packets of data, not much in
 ## The Tricks
 In a nutshell: __Sending the minimum amount of data necessary to interpret the current game state.__
 
-There are a variety of ways of doing this, from most simply not sending data that the client don't need to known about (Like not sending data of objects the client can't see nor interact, If it's irrelevant to known, why known it?), to making predictions about stuff (If someone has been walking forward last update, it is more likely he will keep walking forward until we are certain he has stopped or changed directions).  
+There are a variety of ways of doing this, from most simply not sending data that the client don't need to known about (Like not sending data of objects the client can't see nor interact, If it's irrelevant to known, why known it?), packing all data together (We will see in the next part about it), to making predictions about stuff (If someone has been walking forward last update, it is more likely he will keep walking forward until we are certain he has stopped or changed directions).  
 This can get complicated really fast, but you can take your time learning it.
 
 Some common tricks may be found at this article: https://en.wikipedia.org/wiki/Lag#Solutions_and_lag_compensation
 
-## 
+## The Data
+TinyBirdNet uses UDP (User Datagram Protocol) to communicate, UDP uses a little less data than TCP (Transmission Control Protocol) to send information, but it has less safe handling mechanisms, don't worry tho as the LiteNetLib handles that most graciously!
+
+If you were to send an empty message in UDP, meaning no data is actually sent, the packet would contain at minimum 28bytes(IPv4) or 48bytes(IPv6). This is because the packet needs to contain data about the destination and content, we call those the Header of the packet.  
+
+Remember that Bandwidth is measured by amount of data per second, but one second would mean you have a 1000ms delay, everything happening one second late for clients. Data is constantly sent across the network instead of being sent every second, this is made by fragmenting packets and this fragmentation may have a huge impact on lower Bandwidth connections.
+
+You can read more about how Bandwidth and Packet size may affect Latency here: https://books.google.com.br/books?id=MLxfy6W8bxgC&lpg=PA193&ots=9FaVhqdM2m&dq=56kbps%20packet%20size&pg=PA194#v=onepage&q&f=false
