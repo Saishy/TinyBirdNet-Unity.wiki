@@ -4,7 +4,11 @@ Welcome to the TinyBirdNet-Unity wiki!
 - [[Home|Home]]
    - [What is TinyBirdNet?](#what-is-tinybirdnet)
    - [Why use TinyBirdNet?](#why-use-tinybirdnet)
-- [[Multiplayer Rookie|Multiplayer Rookie]]
+- [[Multiplayer Rookie|Multiplayer-Rookie]]
+   - [[Types of Networked Games|Multiplayer-Rookie#types-of-networked-games]]
+   - [[How do Network?|Multiplayer-Rookie#how-do-network]]
+   - [[The Tricks|Multiplayer-Rookie#the-tricks]]
+   - [[The Data|Multiplayer-Rookie#the-data]]
 
 ## What is TinyBirdNet?
 
