@@ -44,3 +44,9 @@ If you were to send an empty message in UDP, meaning no data is actually sent, t
 Remember that Bandwidth is measured by amount of data per second, but one second would mean you have a 1000ms delay, everything happening one second late for clients. Data is constantly sent across the network instead of being sent every second, this is made by fragmenting packets and this fragmentation may have a huge impact on lower Bandwidth connections.
 
 You can read more about how Bandwidth and Packet size may affect Latency here: https://books.google.com.br/books?id=MLxfy6W8bxgC&lpg=PA193&ots=9FaVhqdM2m&dq=56kbps%20packet%20size&pg=PA194#v=onepage&q&f=false
+
+## TinyBirdNet Client/Server
+TinyBirdNet operates on the basis that there is one Server that every Client connects to. On the included demo any Host will also be a Listen Server, meaning they are a Client and a Server at the same time.
+
+In most cases one would adopt the Server Authority architecture, meaning the Server is the correct version of the game and any important information is validated by it, while Clients try to keep a simulation as close as possible to the Server.  
+This Server Authority is not provided by TinyBirdNet, it's upon you to implement it or not on your game.
