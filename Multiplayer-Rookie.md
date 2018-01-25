@@ -47,7 +47,7 @@ Remember that Bandwidth is measured by amount of data per second, but one second
 You can read more about how Bandwidth and Packet size may affect Latency here: https://books.google.com.br/books?id=MLxfy6W8bxgC&lpg=PA193&ots=9FaVhqdM2m&dq=56kbps%20packet%20size&pg=PA194#v=onepage&q&f=false
 
 ## Client/Server Architecture
-TinyBirdNet operates on the basis that there is one Server that every Client connects to. On the included demo any Host will also be a Listen Server, meaning they are a Client and a Server at the same time.
+TinyBirdNet operates on the basis that there is one Server that every Client connects to. On the included demo any Host will also be a Listen Server, meaning they are a Client and a Server at the same time. (A Client connected to their own computer, which is also a Host)
 
 In most cases one would adopt the Server Authority architecture, meaning the Server is the correct version of the game and any important information is validated by it, while Clients try to keep a simulation as close as possible to the Server.  
 This Server Authority is not provided by TinyBirdNet, it's upon you to implement it or not on your game.
