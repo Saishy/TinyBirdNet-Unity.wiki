@@ -9,6 +9,7 @@ Welcome to the TinyBirdNet-Unity wiki!
    - [[How do Network?|Multiplayer-Rookie#how-do-network]]
    - [[The Tricks|Multiplayer-Rookie#the-tricks]]
    - [[The Data|Multiplayer-Rookie#the-data]]
+   - [[Client/Server Architecture|Multiplayer-Rookie#clientserver-architecture]]
 
 ## What is TinyBirdNet?
 
