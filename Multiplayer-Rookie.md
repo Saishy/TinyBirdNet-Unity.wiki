@@ -6,6 +6,7 @@ Basic concepts will be explained, if you feel you already have a good grasp of i
 - [How do Network?](#how-do-network)
 - [The Tricks](#the-tricks)
 - [The Data](#the-data)
+- [Client/Server Architecture](#clientserver-architecture)
 
 ## Types of Networked Games
 TinyBirdNet uses a **Client/Server** archetype, this mean that each client is connected to a single server. So if a client wants to send information to another client it will first need to send it to the server, who will redirect the information.
@@ -45,7 +46,7 @@ Remember that Bandwidth is measured by amount of data per second, but one second
 
 You can read more about how Bandwidth and Packet size may affect Latency here: https://books.google.com.br/books?id=MLxfy6W8bxgC&lpg=PA193&ots=9FaVhqdM2m&dq=56kbps%20packet%20size&pg=PA194#v=onepage&q&f=false
 
-## TinyBirdNet Client/Server
+## Client/Server Architecture
 TinyBirdNet operates on the basis that there is one Server that every Client connects to. On the included demo any Host will also be a Listen Server, meaning they are a Client and a Server at the same time.
 
 In most cases one would adopt the Server Authority architecture, meaning the Server is the correct version of the game and any important information is validated by it, while Clients try to keep a simulation as close as possible to the Server.  
