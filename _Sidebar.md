@@ -1,4 +1,6 @@
 ### Pages
 
 - [[Home|Home]]  
-- [[Tutorial: Rookie|Multiplayer Rookie]]  
+
+### Tutorial Series
+- [[Understanding Network|Multiplayer Rookie]]  
