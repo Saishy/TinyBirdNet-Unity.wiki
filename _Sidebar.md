@@ -1,4 +1,4 @@
 ### Pages
 
 - [[Home|Home]]  
-- [[Rookie|Multiplayer Rookie]]  
+- [[Tutorial: Rookie|Multiplayer Rookie]]  
