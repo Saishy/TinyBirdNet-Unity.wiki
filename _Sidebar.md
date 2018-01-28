@@ -1,4 +1,4 @@
-**Pages**
+### Pages
 
-[[Home|Home]]  
-[[Rookie|Multiplayer Rookie]]  
+- [[Home|Home]]  
+- [[Rookie|Multiplayer Rookie]]  
