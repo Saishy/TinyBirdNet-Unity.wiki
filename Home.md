@@ -10,6 +10,7 @@ Welcome to the TinyBirdNet-Unity wiki!
    - [[The Tricks|Multiplayer-Rookie#the-tricks]]
    - [[The Data|Multiplayer-Rookie#the-data]]
    - [[Client/Server Architecture|Multiplayer-Rookie#clientserver-architecture]]
+- [[Demo Tutorial: ExamplePawn|Demo-Tutorial:-ExamplePawn]]
 
 ## What is TinyBirdNet?
 
