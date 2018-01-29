@@ -6,4 +6,4 @@
 - [[Understanding Network|Multiplayer Rookie]]  
 
 ### Demo Tutorial
-- [[Demo Tutorial: ExamplePawn|Demo-Tutorial:-ExamplePawn]]
+- [[ExamplePawn|Demo-Tutorial:-ExamplePawn]]
